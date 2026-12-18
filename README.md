@@ -22,14 +22,14 @@
 
 ## 🧪 Лабораторные работы
 
-| Работа | Содержание | Репозиторий |
+| Номер | Содержание | Репозиторий |
 | :--- | :--- | :--- |
-| **ЛР № 1, часть 1** | Анализ предметной области и построение инфологической модели учебного процесса кафедры. | [**Data-Models_Lab1**](https://github.com/gregkorneev-BMSTU/Data-Models_Lab1) |
-| **ЛР № 1, часть 2** | Переход к реляционной модели: **SQLite + DBeaver**, восемь таблиц, внешние ключи, ограничения целостности и ER-диаграмма. | [**Data-Models_Lab1.2**](https://github.com/gregkorneev-BMSTU/Data-Models_Lab1.2) |
-| **ЛР № 2, часть 1** | Выборка и анализ данных с помощью SQL: фильтрация, сортировка, агрегирование, подзапросы и соединения. **14 общих + 2 индивидуальных запроса**. | [**Data-Models_Lab2.1**](https://github.com/gregkorneev-BMSTU/Data-Models_Lab2.1) |
-| **ЛР № 2, часть 2** | Импорт и экспорт **CSV/JSON**, миграция схемы SQLite, резервное копирование, восстановление и проверки целостности. | [**Data-Models_Lab2.2**](https://github.com/gregkorneev-BMSTU/Data-Models_Lab2.2) |
-| **ЛР № 3, часть 1** | Проектирование интерфейса и интерактивного прототипа клиента базы данных в **Figma**. | [**Data-Models_Lab3 · part1**](https://github.com/gregkorneev-BMSTU/Data-Models_Lab3/tree/main/part1) |
-| **ЛР № 3, часть 2** | Разработка **настольного Python/Tkinter-приложения**: работа с SQLite, таблицами, SQL-запросами, импортом, экспортом и журналом действий. | [**Data-Models_Lab3 · part2**](https://github.com/gregkorneev-BMSTU/Data-Models_Lab3/tree/main/part2) |
+| 1.1 | Анализ предметной области и построение инфологической модели учебного процесса кафедры. | [**Data-Models_Lab1**](https://github.com/gregkorneev-BMSTU/Data-Models_Lab1) |
+| 1.2 | Переход к реляционной модели: **SQLite + DBeaver**, восемь таблиц, внешние ключи, ограничения целостности и ER-диаграмма. | [**Data-Models_Lab1.2**](https://github.com/gregkorneev-BMSTU/Data-Models_Lab1.2) |
+| 2.1 | Выборка и анализ данных с помощью SQL: фильтрация, сортировка, агрегирование, подзапросы и соединения. **14 общих + 2 индивидуальных запроса**. | [**Data-Models_Lab2.1**](https://github.com/gregkorneev-BMSTU/Data-Models_Lab2.1) |
+| 2.2 | Импорт и экспорт **CSV/JSON**, миграция схемы SQLite, резервное копирование, восстановление и проверки целостности. | [**Data-Models_Lab2.2**](https://github.com/gregkorneev-BMSTU/Data-Models_Lab2.2) |
+| 3.1 | Проектирование интерфейса и интерактивного прототипа клиента базы данных в **Figma**. | [**Data-Models_Lab3 · part1**](https://github.com/gregkorneev-BMSTU/Data-Models_Lab3/tree/main/part1) |
+| 3.2 | Разработка **настольного Python/Tkinter-приложения**: работа с SQLite, таблицами, SQL-запросами, импортом, экспортом и журналом действий. | [**Data-Models_Lab3 · part2**](https://github.com/gregkorneev-BMSTU/Data-Models_Lab3/tree/main/part2) |
 
 ## 🧩 Функциональное и архитектурное моделирование
 
